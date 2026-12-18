@@ -26,6 +26,6 @@
 
 已通过 GitHub Pages 部署，可直接访问：
 
-🔗 **https://blog.wangruofeng007.com/id-card/**
+🔗 **https://wangruofeng.github.io/id-card/**
 
 源码仓库：https://github.com/wangruofeng/id-card
